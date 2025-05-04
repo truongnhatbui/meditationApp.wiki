@@ -4,7 +4,7 @@ Meditation App
 
 # Description
 
-A beautifully designed Meditation App built using React Native, providing users with features such as guided meditation sessions, dark mode, progress tracking, and notifications to enhance mindfulness."
+A beautifully designed Meditation App built using React Native, providing users with features such as guided meditation sessions, dark mode, progress tracking, and notifications to enhance mindfulness.
 
 # Highlight tools and technologies
 
