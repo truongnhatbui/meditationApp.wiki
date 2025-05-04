@@ -21,7 +21,11 @@ UI libraries
 # List key features
 
 Module-wise architecture
+
 Persistent data storage for users' preferences and progress tracking
+
 Integrate APIs for session recommendations
+
 Toggle between dark and light screens
+
 Put notifications for reminders
