@@ -11,8 +11,11 @@ A beautifully designed Meditation App built using React Native, providing users 
 The tech stack tools and technologies used to build the meditation app.
 
 React Native
+
 Flutter
+
 APIs
+
 UI libraries
 
 # List key features
